@@ -9,6 +9,9 @@ Essa documentação se refere ao trabalho da disciplina de Computação Gráfica
 ## Como compilar, executar e utilizar o código disponibilizado no repositório.
 Primeiramente é necessário realizar o download dos arquivos disponibilizados neste repositório, depois disso é necessário abrir o terminal na pasta que contem os arquivos baixados e seguir os seguintes passos. Lembrando que a maquina deve possuir o Qt 4 instalado para permitir a utilização das bibliotecas contidas no código.
 
+Obs: Antes de começar, certifique-se que está dentro do diretório TrabalhoCG: 
+> $ cd TrabalhoCG
+
 1. Para criar um MakeFile específico da plataforma e poder compilar o código, faça: 
 > $ qmake TrabalhoCG.pro
 
