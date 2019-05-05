@@ -30,7 +30,7 @@ Com o entediamento do código disponibilizado, o grupo adaptou para exibir um ob
 * A utilização da estrutura vector além de arrays comuns por conta do desconhecimento do numero de vértices e faces
 * Transformar as faces quadrangulares em duas faces triangulares
 
-Apos finalizar essa parte, já erá possível exibir um .obj na tela utilizando um for para percorrer e alterar os valores de todos os vértices. A próxima parte foi escrever os shaders para que o objeto seja exibido utilizando esse meio. As mudanças ocorreram nos códigos GLWidget.cpp e GLWidget.h, essa parte foi feita em conjunto inicialmente e finalizado pelo Anderson.
+Após finalizar essa parte, já era possível exibir um .obj na tela utilizando um for para percorrer e alterar os valores de todos os vértices. A próxima parte foi escrever os shaders para que o objeto seja exibido utilizando esse meio. As mudanças ocorreram nos códigos GLWidget.cpp e GLWidget.h, essa parte foi feita em conjunto inicialmente e finalizado pelo Anderson.
 
 Com os shaders funcionando, o grupo encaminhou para a finalização dessa etapa, separando todas as tarefas, foram elas:
 * Documentação do código (Anderson e Thiago)
