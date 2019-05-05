@@ -7,7 +7,7 @@ Essa documentação se refere ao trabalho da disciplina de Computação Gráfica
 * [Thiago Yussuki Uehara](https://github.com/Yussuki) **RA:** 743599
 
 ## Como compilar, executar e utilizar o código disponibilizado no repositório.
-Primeiramente é necessário realizar o download dos arquivos disponibilizados neste repositório, depois disso é necessário abrir o terminal na pasta que contem os arquivos baixados e seguir os seguintes passos.
+Primeiramente é necessário realizar o download dos arquivos disponibilizados neste repositório, depois disso é necessário abrir o terminal na pasta que contem os arquivos baixados e seguir os seguintes passos. Lembrando que a maquina deve possuir o Qt 4 instalado para permitir a utilização das bibliotecas contidas no código.
 
 1. Para criar um MakeFile específico da plataforma e poder compilar o código, faça: 
 > $ qmake TrabalhoCG.pro
