@@ -1,5 +1,5 @@
 ## Bem-vindo a documentação/wiki.
-Essa documentação se refere ao trabalho da disciplina de Computação Gráfica ministrada pelo Professor Mario Lizier do curso de Bacharelado em Ciência da Computação na Universidade Federal de São Carlos - UFSCar no semestre 2019/1
+Essa documentação se refere ao trabalho da disciplina de Computação Gráfica ministrada pelo Professor Mario Lizier, do curso de Bacharelado em Ciência da Computação na Universidade Federal de São Carlos - UFSCar, no semestre 2019/1
 
 **Integrantes do grupo:**
 * [Anderson Pinheiro Garrote](https://github.com/AndersonGarrote) **RA:** 743505
@@ -7,6 +7,8 @@ Essa documentação se refere ao trabalho da disciplina de Computação Gráfica
 * [Thiago Yussuki Uehara](https://github.com/Yussuki) **RA:** 743599
 
 ## Como compilar, executar e utilizar o código disponibilizado no repositório.
+Primeiramente é necessário realizar o download dos arquivos disponibilizados neste repositório, depois disso é necessário abrir o terminal na pasta que contem os arquivos baixados e seguir os seguintes passos.
+
 1. Para criar um MakeFile específico da plataforma e poder compilar o código, faça: 
 > $ qmake TrabalhoCG.pro
 
