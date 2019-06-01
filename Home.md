@@ -57,9 +57,8 @@ Mais adiante será descrito como o grupo atendeu cada requisito.
 
 Como o grupo deu continuidade ao código criado na fase anterior, não foi necessário interpretar o código igual foi no inicio. Com isso, o foco desde o inicio foi realizar a implementação dos requisitos diretamente no código. As principais mudanças foram:
 * Criar uma nova classe chamada Objeto, com isso grande parte do código e das responsabilidades do GLWidget foram migradas para essa nova classe e foi criado um vetor de objetos dessa classe no GLWidget. 
-* Assim a classe Objeto fica responsável pelas operações envolvendo cada objeto (leitura do arquivo, administração e armazenamento das informações do objeto e exibição do objeto na tela). 
+* A classe Objeto fica responsável pelas operações envolvendo cada objeto (leitura do arquivo, administração e armazenamento das informações do objeto e exibição do objeto na tela). 
 * A classe GLWidget fica responsável por controlar a cena toda, colocando os objetos e manipulando as matrizes utilizadas no shader (sobre as matrizes, mais detalhes serão discutidos a diante).
-* Alterar o arquivo TrabalhoCG.pro para poder compilar a nova classe Objeto.
 
 Após finalizar essa parte, já era possível exibir dois objetos (.obj) na tela, atendendo ao requisito **Visualização de pelo menos dois objetos diferentes;**.
 
