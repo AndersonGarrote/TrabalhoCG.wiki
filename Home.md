@@ -1,4 +1,4 @@
-## Bem-vindo a documentação/wiki.
+## Bem-vindo a documentação/wiki desse projeto.
 Essa documentação se refere ao trabalho da disciplina de Computação Gráfica ministrada pelo Professor Mario Lizier, do curso de Bacharelado em Ciência da Computação na Universidade Federal de São Carlos - UFSCar, no semestre 2019/1
 
 **Integrantes do grupo:**
@@ -21,9 +21,12 @@ Obs: Antes de começar, certifique-se que está dentro do diretório TrabalhoCG:
 3. Para executar faça: 
 > $ ./TrabalhoCG
 
-4. Para utilizar o código: quando o programa estiver em execução, o objeto será carregado automaticamente, não sendo necessário selecionar nenhum arquivo. Logo, o objeto será mostrado na janela e o usuário pode interagir com a janela das seguintes formas:
-* Mover o objeto: Basta segurar o botão esquerdo do mouse e arrastando para qualquer direção desejada
-* Zoom no objeto: Basta rolar o scroll do mouse
+4. Para utilizar o código: quando o programa estiver em execução, o objeto será carregado automaticamente, não sendo necessário selecionar nenhum arquivo. Logo, o objeto será mostrado na janela e o usuário pode interagir com a janela e os objetos das seguintes formas:
+* Rotacionar a cena: Basta segurar o botão esquerdo do mouse e arrastando para qualquer direção desejada
+* Zoom no objeto: Basta rolar o scroll do mouse ou utilizar os botoes de **Zoom In** ou **Zoom Out** no menu superior da janela
+* Trocar de câmera: Basta procurar o item **câmera** no menu superior da janela, dentro dela é possível alternar a câmera utilizada
+* Sair ou fechar a janela: Basta apertar o **X** no canto superior direito da janela ou o item **Opções** no menu superior da janela, dentro desse item é possível selecionar para sair.
+* Movimentar o boneco de lego no plano do chão: Basta apertar **W**, **A**, **S** ou **D** para realizar o movimento do boneco sobre o plano/chão de lego.
 
 ## Atividade Prática - A1
 Nessa etapa, foi utilizado o código exemplo01-Qt disponibilizado pelo professor em sala de aula. O grupo entendeu o funcionamento do código e como fazia para exibir um objeto no formato .vtk na tela. 
