@@ -26,7 +26,8 @@ Obs: Antes de começar, certifique-se que está dentro do diretório TrabalhoCG:
 * _**Zoom no objeto:**_ Basta rolar o scroll do mouse ou utilizar os botoes de **Zoom In** ou **Zoom Out** no menu superior da janela
 * _**Trocar de câmera:**_ Basta procurar o item **câmera** no menu superior da janela, dentro dela é possível alternar a câmera utilizada
 * _**Sair ou fechar a janela:**_ Basta apertar o **X** no canto superior direito da janela ou o item **Opções** no menu superior da janela, dentro desse item é possível selecionar para sair.
-* _**Movimentar o boneco de lego no plano do chão:**_ Basta apertar **W**, **A**, **S** ou **D** para realizar o movimento do boneco sobre o plano/chão de lego.
+* _**Movimentar o boneco de lego no plano do chão:**_ Basta apertar **W**, **↑**, **A**, **←**, **S**, **↓**, **D** ou **→** para realizar o movimento do boneco sobre o plano/chão de lego.
+* _**Acessar essa wiki:**_ Basta procurar o item **Ajuda** no menu superior da janela, dentro dela há uma opção Wiki que abre essa pagina.
 
 ## Atividade Prática - A1
 Nessa etapa, foi utilizado o código exemplo01-Qt disponibilizado pelo professor em sala de aula. O grupo entendeu o funcionamento do código e como fazia para exibir um objeto no formato .vtk na tela. 
