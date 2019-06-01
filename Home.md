@@ -46,6 +46,7 @@ Com os shaders funcionando, o grupo encaminhou para a finalização dessa etapa,
 
 ## Atividade Prática - A2
 Antes de começar essa fase, o grupo definiu que o tema do trabalho seria uma cena envolvendo peças de lego, ou seja um ambiente de lego.
+
 Nessa etapa, o grupo deu continuidade ao código criado na fase anterior e implementou todos os requisitos pedidos pelo Professor da disciplina, os requisitos são:
 * Visualização de pelo menos dois objetos diferentes;
 * Alguma iteração do usuário (teclado ou mouse), movendo pelo menos um dos objetos 
