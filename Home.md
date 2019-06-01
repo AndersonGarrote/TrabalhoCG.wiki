@@ -72,7 +72,10 @@ Como foi requisitado uma unica Matriz de Visualização para toda a a cena, na m
 
 
 DESCREVER - Alguma iteração do usuário (teclado ou mouse), movendo pelo menos um dos objetos 
-DESCREVER - Duas posições distintas de câmeras
+
+
+
+Para a criação de mais câmeras na cena, foi adicionado um vetor de Câmeras na classe GLWidget que armazena as informações de cada câmera disponível na cena (2, no momento). Também foi mantida a variável câmera da fase anterior, ela sempre é a câmera a ser utilizada, tudo que é feito é alterar as variáveis dela para as da câmera desejada. Para o usuário alterar a câmera, ele deve selecionar a aba "Câmera" e clicar na câmera desejada, assim sua visão mudará para a mesma da câmera selecionada.
 
 Portando, todos os requisitos pedidos na **Atividade Prática - A2** foram realizadas como descrito anteriormente e dentro do prazo estipulado. Foi requisitado também:
 * A documentação da fase na Wiki: feito exatamente nesse documento.
