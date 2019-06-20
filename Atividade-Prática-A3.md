@@ -5,7 +5,7 @@ Nessa etapa, o grupo deu continuidade ao código criado na fase anterior e imple
 Mais adiante será descrito como o grupo atendeu cada requisito.
 
 O código da fase anterior já contia o modelo de iluminação e tonalização Gouraud, implementado no vertex shader (vphong.glsl). Com isso, as primeiras mudanças dessa fase foram:
-* Mover o modelo de iluminação e tonalização do vertex shader para o fragment shader (fphong.glsl). Desse modo, o vertex shader recebe as normais das faces, multiplica pela matriz normalMatrix e envia o resultado para o fragment shader. Anteriormente o vertex shader utilizava esse resultado para calcular a iluminação e tonalização no formato do modelo de Gouraud.
+* Mover o modelo de iluminação e tonalização do vertex shader para o fragment shader (fphong.glsl). Desse modo, o vertex shader recebe as normais das faces, multiplica pela matriz normalMatrix e envia o resultado para o fragment shader. Anteriormente o vertex shader utilizava esse resultado para calcular a iluminação e tonalização no formato do modelo de Gouraud, mas com o modelo Phong, esse calculo não é mais feito no vertex shader.
 * O fragment shader por sua vez recebe os resultados do vertex shader e utiliza esses resultados em seus cálculos para realizar a iluminação e tonalização seguindo o modelo de Phong.
 
 Após finalizar essa parte, já era possível observar os resultados do modelo de iluminação e tonalização Phong, atendendo ao requisito **Shader próprio incluindo o modelo de iluminação e tonalização phong.**.
