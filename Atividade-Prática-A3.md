@@ -8,7 +8,7 @@ O código da fase anterior já contia o modelo de iluminação e tonalização G
 * Mover o modelo de iluminação e tonalização do vertex shader para o fragment shader (fphong.glsl). Desse modo, o vertex shader recebe as normais das faces, multiplica pela matriz normalMatrix e envia o resultado para o fragment shader. Anteriormente o vertex shader utilizava esse resultado para calcular a iluminação e tonalização no formato do modelo de Gouraud, mas para o modelo Phong, esse calculo não deve ser mais feito no vertex shader.
 * O fragment shader por sua vez recebe os resultados do vertex shader e utiliza esses resultados em seus cálculos para realizar a iluminação e tonalização seguindo o modelo de Phong.
 
-Após finalizar essa parte, já era possível observar os resultados do modelo de iluminação e tonalização Phong, atendendo ao requisito **Shader próprio incluindo o modelo de iluminação e tonalização phong.**.
+Após finalizar essa parte, já era possível observar os resultados do modelo de iluminação e tonalização Phong, atendendo ao requisito **Shader próprio incluindo o modelo de iluminação e tonalização phong.**
 
 Sobre a utilização de uma curva na cena, o grupo decidiu criar um salto para frente e para cima (formando uma curva). Para isso, foi utilizado o algoritmo de Bézier para criar uma curva com os seguintes três pontos de controle:
 * Ponto 1: x = 0.0 , y = 0.054 , z = 0.0;
