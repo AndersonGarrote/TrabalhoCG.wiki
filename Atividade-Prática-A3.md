@@ -10,14 +10,14 @@ O código da fase anterior já contia o modelo de iluminação e tonalização G
 
 Após finalizar essa parte, já era possível observar os resultados do modelo de iluminação e tonalização Phong, atendendo ao requisito **Shader próprio incluindo o modelo de iluminação e tonalização phong.**
 
-Sobre a utilização de uma curva na cena, o grupo decidiu criar um salto para frente e para cima (formando uma curva). Para isso, foi utilizado o algoritmo de Bézier para criar uma curva com os seguintes três pontos de controle:
+Sobre a utilização de uma curva na cena, o grupo decidiu criar um salto para frente e para cima (formando uma curva bidirecional). Para isso, foi utilizado o algoritmo de Bézier para criar uma curva com os seguintes três pontos de controle:
 * Ponto 1: x = 0.0 , y = 0.054 , z = 0.0;
 * Ponto 2: x = 0.0 , y = 0.25 , z = 0.05;
 * Ponto 3: x = 0.0 , y = 0.054 , z = 0.1;
 
-O valor de x não é alterado, pois o grupo modelou o salto para ser na direção z (para frente) e y (para subir) do plano. 
+O valor de x não é alterado, pois o grupo modelou o salto para ser bidirecional: z (para frente) e y (para subir) 
 
-O valor y representa a altura do salto (no ponto 1 e 3 o valor y é 0.054, pois o ponto central do boneco tem valor y = 0.054 para ele ficar sobre o plano/chão de lego e com isso os pontos de controle devem possuir no minimo esse valor para que o boneco não fica dentro do chão. No ponto 2, o valor de y é maior que 0.054 para que o boneco suba durante o salto.
+O valor y representa a altura do salto (no ponto 1 e 3 o valor y é 0.054, pois o ponto central do boneco tem valor y = 0.054 para ele ficar sobre o plano/chão de lego e com isso os pontos de controle devem possuir no minimo esse valor para o boneco não ficar dentro do chão durante o salto. No ponto 2, o valor de y é maior que 0.054 para que o boneco suba durante o salto.
 
 O valor z representa a distancia percorrida no salto, no ponto inicial o valor é 0.0, depois passa pela altura máxima na metade do salto e termina a uma distancia de 0.1 da posição inicial.
 
