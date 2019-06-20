@@ -28,5 +28,6 @@ Obs: Antes de começar, certifique-se que está dentro do diretório TrabalhoCG:
 * _**Sair ou fechar a janela:**_ Basta apertar o **X** no canto superior direito da janela ou o item **Opções** no menu superior da janela, dentro desse item é possível selecionar para sair.
 * _**Movimentar o boneco de lego no plano do chão:**_ Basta apertar **W**, **↑**, **A**, **←**, **S**, **↓**, **D** ou **→** para realizar o movimento do boneco sobre o plano/chão de lego.
 * _**Acessar essa wiki:**_ Basta procurar o item **Ajuda** no menu superior da janela, dentro dela há uma opção Wiki que abre essa pagina.
+* _**Fazer o boneco de lego saltar:**_ Bastar apertar e segurar a tecla de **Espaço** para realizar o salto do boneco sobre o plano/chão de lego. Se a tecla de **Espaço** for apertada e não segurada, o boneco não ira realizar o salto. Se parar de pressionar a tecla de **Espaço**, o boneco ira cair verticalmente no chão sob o ponto atual do salto.
 
 O restante da wiki, que explica sobre todas as atividades práticas do trabalho, além do Manual de Controles e Opções estão no menu lateral direito desta pagina.
