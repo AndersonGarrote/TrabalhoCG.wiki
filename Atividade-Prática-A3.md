@@ -25,6 +25,8 @@ Para o salto respeitar a posição e direção atual do boneco antes da curva, o
 
 Conforme a tecla de espaço é pressionada, o algoritmo de Bézier calcula os pontos da curva formada pelos três pontos de controle e retorna o ponto atual, esse ponto retornado é multiplicado pela matriz de transformação para calcular o ponto real que o objeto deve estar. O resultado dessa multiplicação é substituída na posição do boneco e em seguida é feito a atualização da tela para exibir o boneco na nova posição.
 
+Se durante o salto, a tecla de espaço parar de ser pressionada, o boneco cai no chão de lego, exatamente na posição x e z atual o salto, apenas o valor da altura (y) volta a ser o valor normal de 0.054.
+
 Com isso, é possível observar o salto do boneco ao pressionar e segurar a tecla de espaço. Atendendo ao requisito **Implementação de uma curva na cena: movimento ou objeto;**.
 
 Portando, todos os requisitos pedidos na **Atividade Prática - A3** foram realizadas como descrito anteriormente e dentro do prazo estipulado. Foi requisitado também:
