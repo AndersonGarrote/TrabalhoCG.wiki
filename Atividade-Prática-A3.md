@@ -17,7 +17,7 @@ Sobre a utilização de uma curva na cena, o grupo decidiu criar um salto para f
 
 O valor de x não é alterado, pois o grupo modelou o salto para ser bidirecional: z (para frente) e y (para subir) 
 
-O valor y representa a altura do salto (no ponto 1 e 3 o valor y é 0.054, pois o ponto central do boneco tem valor y = 0.054 para ele ficar sobre o plano/chão de lego e com isso os pontos de controle devem possuir no minimo esse valor para o boneco não ficar dentro do chão durante o salto. No ponto 2, o valor de y é maior que 0.054 para que o boneco suba durante o salto.
+O valor y representa a altura do salto, no ponto 1 e 3 o valor y é 0.054, pois o ponto central do boneco tem valor y = 0.054 para ele ficar sobre o plano/chão de lego e com isso os pontos de controle devem possuir no minimo esse valor para o boneco não ficar dentro do chão durante o salto. No ponto 2, o valor de y é maior que 0.054 para que o boneco suba durante o salto.
 
 O valor z representa a distancia percorrida no salto, no ponto inicial o valor é 0.0, depois passa pela altura máxima na metade do salto e termina a uma distancia de 0.1 da posição inicial.
 
