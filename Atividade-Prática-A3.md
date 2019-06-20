@@ -27,7 +27,9 @@ Conforme a tecla de espaço é pressionada, o algoritmo de Bézier calcula os po
 
 Se durante o salto, a tecla de espaço parar de ser pressionada, o boneco cai no chão de lego, exatamente na posição x e z atual o salto, apenas o valor da altura (y) volta a ser o valor normal de 0.054.
 
-Com isso, é possível observar o salto do boneco ao pressionar e segurar a tecla de espaço. Atendendo ao requisito **Implementação de uma curva na cena: movimento ou objeto;**.
+A maior parte da implementação desse salto/curva aconteceu na classe Player. Com isso, é possível observar o salto do boneco ao pressionar e segurar a tecla de espaço. Atendendo ao requisito **Implementação de uma curva na cena: movimento ou objeto;**.
+
+Como essa Atividade A3 tinha menos requisitos para serem atendidos, o grupo realizou quase toda a implementação dos requisitos em conjunto, após o término das aulas de Computação Gráfica.
 
 Portando, todos os requisitos pedidos na **Atividade Prática - A3** foram realizadas como descrito anteriormente e dentro do prazo estipulado. Foi requisitado também:
 * A documentação da fase na Wiki, descrição e indicação dos requisitos atendidos: feito exatamente nesse documento.
