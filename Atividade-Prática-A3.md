@@ -21,7 +21,7 @@ O valor y representa a altura do salto, no ponto 1 e 3 o valor y é 0.054, pois 
 
 O valor z representa a distancia percorrida no salto, no ponto inicial o valor é 0.0, depois passa pela altura máxima na metade do salto e termina a uma distancia de 0.1 da posição inicial.
 
-Para o salto respeitar a posição e direção atual do boneco antes da curva, o ponto inicial e o angulo de rotação do boneco são armazenados antes de começar o salto. Esses valores são utilizados na criação da matriz de transformação, o ponto inicial é utilizado na translação e o angulo de rotação é utilizado na rotação.
+Para o salto respeitar a posição e direção atual do boneco antes da curva, o ponto inicial e o ângulo de rotação do boneco são armazenados antes de começar o salto. Esses valores são utilizados na criação da matriz de transformação, o ponto inicial é utilizado na translação e o ângulo de rotação é utilizado na rotação.
 
 Conforme a tecla de espaço é pressionada, o algoritmo de Bézier calcula os pontos da curva formada pelos três pontos de controle e retorna o ponto atual, esse ponto retornado é multiplicado pela matriz de transformação para calcular o ponto real que o objeto deve estar. O resultado dessa multiplicação é substituída na posição do boneco e em seguida é feito a atualização da tela para exibir o boneco na nova posição.
 
