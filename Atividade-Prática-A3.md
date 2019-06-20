@@ -1,6 +1,7 @@
 Nessa etapa, o grupo deu continuidade ao código criado na fase anterior e implementou todos os requisitos pedidos pelo Professor da disciplina, os requisitos são:
 * Implementação de uma curva na cena: movimento ou objeto;
 * Shader próprio incluindo o modelo de iluminação e tonalização phong.
+
 Mais adiante será descrito como o grupo atendeu cada requisito.
 
 O código da fase anterior já contia o modelo de iluminação e tonalização Gouraud, implementado no vertex shader (vphong.glsl). Com isso, as primeiras mudanças dessa fase foram:
