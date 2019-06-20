@@ -29,4 +29,4 @@ Obs: Antes de começar, certifique-se que está dentro do diretório TrabalhoCG:
 * _**Movimentar o boneco de lego no plano do chão:**_ Basta apertar **W**, **↑**, **A**, **←**, **S**, **↓**, **D** ou **→** para realizar o movimento do boneco sobre o plano/chão de lego.
 * _**Acessar essa wiki:**_ Basta procurar o item **Ajuda** no menu superior da janela, dentro dela há uma opção Wiki que abre essa pagina.
 
-O restante da wiki, que explica sobre as atividades práticas 1 e 2 do trabalho e o Manual de Controles e Opções estão no menu lateral direito desta pagina.
+O restante da wiki, que explica sobre todas as atividades práticas do trabalho, além do Manual de Controles e Opções estão no menu lateral direito desta pagina.
