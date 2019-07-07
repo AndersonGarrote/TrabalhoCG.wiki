@@ -16,6 +16,8 @@ Os requisitos: Alguma iteração do usuário (teclado ou mouse), duas posições
 
 Os requisitos: Uma curva de bézir e shader próprio com cálculo de iluminação phong (em shader próprio ) já foram implementados na Atividade Prática A3, como não houve nenhuma mudança em relação ao que foi implementado anteriormente, não será descrito novamente. [Mais informações sobre a atividade prática A3](https://github.com/AndersonGarrote/TrabalhoCG/wiki/Atividade-Pr%C3%A1tica-A3).
 
+O requisito: Dois movimentos distintos já foi implementado anteriormente, o primeiro movimento é o de andar com as teclas (WASD) que foi implementado na Atividade Prática A2 e o segundo movimento é o de pular com a tecla de espaço que foi implementando na Atividade Prática A3, como não houve nenhuma mudança em relação ao que foi implementado anteriormente, não será descrito novamente.
+
 O código da fase anterior já carregava mais de um objeto, logo, não foi preciso implementar essa funcionalidade, apenas foi necessário adicionar/importar os arquivos .obj, posicionar os objetos nas devidas posições, com a correção de escala e rotação para montar o cenário. Com isso, foi preciso alterar apenas o código GLWidget.cpp. 
 
 No total, foram 13 objetos carregados, sendo eles:
