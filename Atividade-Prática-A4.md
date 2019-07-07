@@ -1,1 +1,18 @@
-a
+Nessa etapa, o grupo deu continuidade ao código criado na fase anterior e implementou todos os requisitos pedidos pelo Professor da disciplina, os requisitos são:
+* Dois objetos carregados de arquivos
+* Cinco objetos no total
+* Dois movimentos distintos
+* Uma curva de bézier
+* Textura em algum modelo obj
+* Textura em algum objeto simples
+* Shader próprio com cálculo de iluminação phong (em shader próprio)
+* Duas posições distintas de câmeras
+* Alguma iteração do usuário (teclado ou mouse)
+* Um objeto articulado (uso movimento relativo)
+
+Mais adiante será descrito como o grupo atendeu cada requisito.
+
+Os requisitos: Duas posições distintas de câmeras e dois objetos carregados de arquivos já foram implementados na Atividade Prática A2, como não houve nenhum mudança em relação ao que foi implementado anteriormente, não será descrito novamente. [Mais informação sobre a atividade prática A2](https://github.com/AndersonGarrote/TrabalhoCG/wiki/Atividade-Pr%C3%A1tica---A2).
+
+Os requisitos: Uma curva de bézir e shader próprio com cálculo de iluminação phong (em shader próprio ) já foram implementados na Atividade Prática A3, como não houve nenhuma mudança em relação ao que foi implementado anteriormente, não será descrito novamente. [Mais informações sobre a atividade prática A3](https://github.com/AndersonGarrote/TrabalhoCG/wiki/Atividade-Pr%C3%A1tica-A3).
+
