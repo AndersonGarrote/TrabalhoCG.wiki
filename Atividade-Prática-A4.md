@@ -30,4 +30,4 @@ No total, foram 13 objetos carregados, sendo eles:
 * 1 objeto de poltrona
 * 1 objeto de caixa aberta
 
-Após finalizar essa parte, já era possível observar os 13 objetos distintos carregados de arquivos .obj, atendendo a dois requisitos **Dois objetos carregados de arquivos e Cinco objetos no total**.
+Após finalizar essa parte, já era possível observar os 13 objetos distintos carregados de arquivos .obj, atendendo a dois requisitos **Dois objetos carregados de arquivos** e **Cinco objetos no total**.
