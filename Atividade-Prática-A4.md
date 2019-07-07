@@ -16,4 +16,18 @@ Os requisitos: Alguma iteração do usuário (teclado ou mouse), duas posições
 
 Os requisitos: Uma curva de bézir e shader próprio com cálculo de iluminação phong (em shader próprio ) já foram implementados na Atividade Prática A3, como não houve nenhuma mudança em relação ao que foi implementado anteriormente, não será descrito novamente. [Mais informações sobre a atividade prática A3](https://github.com/AndersonGarrote/TrabalhoCG/wiki/Atividade-Pr%C3%A1tica-A3).
 
-O código da fase anterior já carregava mais de um objeto, logo, não foi preciso implementar essa funcionalidade, apenas foi necessário adicionar/importar os arquivos .obj, posicionar os objetos nas devidas posições, com a correção de escala e rotação para montar o cenário. Com isso, foi preciso alterar apenas o código GLWidget.cpp.
+O código da fase anterior já carregava mais de um objeto, logo, não foi preciso implementar essa funcionalidade, apenas foi necessário adicionar/importar os arquivos .obj, posicionar os objetos nas devidas posições, com a correção de escala e rotação para montar o cenário. Com isso, foi preciso alterar apenas o código GLWidget.cpp. 
+
+No total, foram 13 objetos carregados, sendo eles:
+* 1 objeto de chão
+* 1 objeto de boneco
+* 4 objetos de blocos para rotacionar o boneco
+* 1 objeto de escrivaninha
+* 1 objeto de cadeira
+* 1 objeto de laptop
+* 1 objeto de lampada 
+* 1 objeto de foguete
+* 1 objeto de poltrona
+* 1 objeto de caixa aberta
+
+Após finalizar essa parte, já era possível observar os 13 objetos distintos carregados de arquivos .obj, atendendo a dois requisitos **Dois objetos carregados de arquivos e Cinco objetos no total**.
