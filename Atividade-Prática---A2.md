@@ -7,6 +7,7 @@ Nessa etapa, o grupo deu continuidade ao código criado na fase anterior e imple
 * Matriz de Transformação do modelo (uma diferente para cada modelo);
 * Matriz de Visualização (uma para toda a a cena).
 * Duas posições distintas de câmeras
+
 Mais adiante será descrito como o grupo atendeu cada requisito.
 
 Como o grupo deu continuidade ao código criado na fase anterior, não foi necessário interpretar o código igual foi no inicio. Com isso, o foco desde o inicio foi realizar a implementação dos requisitos diretamente no código. As primeiras mudanças foram:
