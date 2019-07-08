@@ -32,4 +32,24 @@ No total, foram 13 objetos carregados, sendo eles:
 * 1 objeto de poltrona
 * 1 objeto de caixa aberta
 
-Após finalizar essa parte, já era possível observar os 13 objetos distintos carregados de arquivos .obj, atendendo a dois requisitos **Dois objetos carregados de arquivos** e **Cinco objetos no total**.
+Após finalizar essa parte, já era possível observar os 13 objetos distintos carregados de arquivos .obj, atendendo a dois requisitos **Dois objetos carregados de arquivos** e **Cinco objetos no total**. Essa parte foi feita pelo integrante Leonardo.
+
+Descrever: Um objeto articulado (uso movimento relativo), parte feita pelo Thiago e Anderson
+
+Descrever: Textura em algum modelo obj, parte feita pelo Anderson e Leonardo
+
+Descrever: Textura em algum objeto simples, parte feita pelo Anderson
+
+
+Portando, todos os requisitos pedidos na Atividade Prática - A4 foram realizadas como descrito anteriormente e dentro do prazo estipulado. Foi requisitado também:
+
+* A documentação da fase na Wiki, descrição e indicação dos requisitos atendidos: feito exatamente nesse documento.
+
+* Apresentação do trabalho (tema, objetivos, funcionalidades, ...)
+
+* Descrição do desenvolvimento do projeto >divisão de tarefas, dificuldades, bibliotecas utilizadas, ...)
+a
+
+* Manual de como executar/jogar;
+
+* Descrição das funcionalidades extras imprementadas e possíveis continuações futuras;
