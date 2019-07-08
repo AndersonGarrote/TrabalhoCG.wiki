@@ -35,6 +35,7 @@ No total, foram 13 objetos carregados, sendo eles:
 Após finalizar essa parte, já era possível observar os 13 objetos distintos carregados de arquivos .obj, atendendo a dois requisitos **Dois objetos carregados de arquivos** e **Cinco objetos no total**. Essa parte foi feita pelo integrante Leonardo.
 
 Descrever: Um objeto articulado (uso movimento relativo), parte feita pelo Thiago e Anderson
+Neste requisito, foram criados quatro objetos, cubos que orbitam o player a todo momento, não importanto se este se movimenta ou pula. Utilizando um timer para que o processo de cálculo e movimento desses objetos a todo momento. A nova posição é cálculada por meio das funções seno e cosseno e uma variável double determina qual o ângulo que o objeto se encontra na circunferência.
 
 Descrever: Textura em algum modelo obj, parte feita pelo Anderson e Leonardo
 
