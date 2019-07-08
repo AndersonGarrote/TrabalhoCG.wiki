@@ -45,12 +45,10 @@ Portando, todos os requisitos pedidos na Atividade Prática - A4 foram realizada
 
 * A documentação da fase na Wiki, descrição e indicação dos requisitos atendidos: feito exatamente nesse documento.
 
-* Apresentação do trabalho (tema, objetivos, funcionalidades, ...)
+* Apresentação do trabalho (tema, objetivos, funcionalidades, ...): O tema do trabalho foi feito sobre a ideia de lego e com isso, o grupo construiu uma cena onde o objeto principal da cena é o boneco de lego que pode andar ou saltar. DESCREVER OBJETIVO DEPOIS. As funcionalidades do trabalho podem ser encontradas em [Manual de controle e opções](https://github.com/AndersonGarrote/TrabalhoCG/wiki/Manual-de-Controles-e-Op%C3%A7%C3%B5es).
 
-* Descrição do desenvolvimento do projeto >divisão de tarefas, dificuldades, bibliotecas utilizadas, ...)
+* Descrição do desenvolvimento do projeto (divisão de tarefas, dificuldades, bibliotecas utilizadas, ...): A divisão de tarefas já foi especificada em cada requisito descrito anteriormente. Houve dificuldade em realizar o mapeamento de texturas (desde a interpretação dos "vt" do arquivo até a exibição das texturas nos objetos), além disso, o grupo também tentou implementar a detecção de colisão, mas houve dificuldades e por isso não foi feito. Nesse projeto foi utilizado a biblioteca do Qt e a IDE do Qt também para realizar o desenvolvimento do projeto. Com exceção do mapeamento de textura o restante do desenvolvimento do projeto andou de acordo com o esperado e sem grandes dificuldades.
 
-a
+* Manual de como executar/jogar: As intruções para compilar e executar o projeto estão descritas na [Home](https://github.com/AndersonGarrote/TrabalhoCG/wiki) e as instruções de como jogar estão descritas no [Manual de controle e opções](https://github.com/AndersonGarrote/TrabalhoCG/wiki/Manual-de-Controles-e-Op%C3%A7%C3%B5es)
 
-* Manual de como executar/jogar;
-
-* Descrição das funcionalidades extras imprementadas e possíveis continuações futuras;
+* Descrição das funcionalidades extras implementadas e possíveis continuações futuras: O grupo adicionou mais objetos que o número pedido (5 objetos) para cumprir com o requisito extra de mais objetos. 
