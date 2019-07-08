@@ -48,6 +48,7 @@ Portando, todos os requisitos pedidos na Atividade Prática - A4 foram realizada
 * Apresentação do trabalho (tema, objetivos, funcionalidades, ...)
 
 * Descrição do desenvolvimento do projeto >divisão de tarefas, dificuldades, bibliotecas utilizadas, ...)
+
 a
 
 * Manual de como executar/jogar;
