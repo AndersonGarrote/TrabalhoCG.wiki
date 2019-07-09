@@ -41,7 +41,9 @@ O grupo tentou realizar o requisito de **Textura em algum modelo obj**, mas houv
 
 O requisito de **Textura em algum objeto simples** foi implementado nos cubos que estão espalhados pela cena, com as faces sendo passadas para o _shader_ como um buffer de textura, tendo suas coordenadas interpoladas. A implementação pode ser verificada no método _paintCubeGL()_ da classe Objeto. Além disso, foi necessário alterar os arquivos dos shaders para estes exibirem a textura. Esta parte  foi feita pelo integrante Anderson.
 
-Como extra, implementamos um **Menu de selecão de shader**, que permite trocar o shader de todos os objetos da cena juntos, escolhendo entre os algoritmos Phong e Gouraud. Esta parte foi feita pelo integrante Anderson.
+Como extra, foi implementado um **Menu de selecão de shader**, que permite trocar o shader de todos os objetos da cena juntos, escolhendo entre os algoritmos Phong e Gouraud. Esta parte foi feita pelo integrante Anderson.
+
+Outro extra, foi adicionou mais objetos que o número pedido para cumprir com o requisito extra de mais objetos. Além disso, foi feito uma pequena detecção de colisão que verifica apenas quando o personagem está colidindo com um cubo mágico, mas não foi feito a detecção de colisão para todos os outros objetos. Esta parte foi feita pelo integrante Leonardo.
 
 Portanto, todos os requisitos pedidos na Atividade Prática - A4, com exceção do requisito **Textura em algum modelo obj**, foram realizadas como descrito anteriormente e dentro do prazo estipulado. Foi requisitado também:
 
@@ -53,4 +55,4 @@ Portanto, todos os requisitos pedidos na Atividade Prática - A4, com exceção 
 
 * Manual de como executar/jogar: As instruções para compilar e executar o projeto estão descritas na [Home](https://github.com/AndersonGarrote/TrabalhoCG/wiki) e as instruções de como jogar estão descritas no [Tutorial de como jogar](https://github.com/AndersonGarrote/TrabalhoCG/wiki/Tutorial-de-como-jogar)
 
-* Descrição das funcionalidades extras implementadas e possíveis continuações futuras: O grupo adicionou mais objetos que o número pedido para cumprir com o requisito extra de mais objetos. Além disso, foi feito uma pequena detecção de colisão que verifica apenas quando o personagem está colidindo com um cubo mágico, mas não foi feito a detecção de colisão para todos os outros objetos. Uma continuação futura que o grupo almeja é o desenvolvimento de um jogo com base nesse trabalho já desenvolvido, adicionando uma detecção de colisão completa, texturas em todos os objetos e com mais funcionalidades/jogabilidade para quem for jogar.
+* Descrição das funcionalidades extras implementadas e possíveis continuações futuras: As funcionalidades extras foram descritas anteriormente nessa pagina. Uma continuação futura que o grupo almeja é o desenvolvimento de um jogo com base nesse trabalho já desenvolvido, adicionando uma detecção de colisão completa, texturas em todos os objetos e com mais funcionalidades/jogabilidade para quem for jogar.
