@@ -30,4 +30,4 @@ Obs: Antes de começar, certifique-se que está dentro do diretório TrabalhoCG:
 * _**Acessar essa wiki:**_ Basta procurar o item **Ajuda** no menu superior da janela, dentro dela há uma opção Wiki que abre essa pagina.
 * _**Fazer o boneco de lego saltar:**_ Bastar apertar e segurar a tecla de **Espaço** para realizar o salto do boneco sobre o plano/chão de lego. Se a tecla de **Espaço** for apertada e não segurada, o boneco não ira realizar o salto. Se parar de pressionar a tecla de **Espaço**, o boneco ira cair verticalmente no chão sob o ponto atual do salto.
 
-O restante da wiki, que explica sobre todas as atividades práticas do trabalho, além do Manual de Controles e Opções estão no menu lateral direito desta pagina.
+O restante da wiki, que explica sobre todas as atividades práticas do trabalho, além do Tutorial de como jogar e do Manual de Controles e Opções estão no menu lateral direito desta pagina.
