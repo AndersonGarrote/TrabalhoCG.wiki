@@ -20,10 +20,9 @@ O requisito: Dois movimentos distintos já foi implementado anteriormente, o pri
 
 O código da fase anterior já carregava mais de um objeto, logo, não foi preciso implementar essa funcionalidade, apenas foi necessário adicionar/importar os arquivos .obj, posicionar os objetos nas devidas posições, com a correção de escala e rotação para montar o cenário. Com isso, foi preciso alterar apenas o código GLWidget.cpp. 
 
-No total, foram 13 objetos carregados, sendo eles:
+No total, foram 9 objetos carregados de arquivo (.obj), sendo eles:
 * 1 objeto de chão
 * 1 objeto de boneco
-* 4 objetos de blocos para rotacionar o boneco
 * 1 objeto de escrivaninha
 * 1 objeto de cadeira
 * 1 objeto de laptop
@@ -32,10 +31,11 @@ No total, foram 13 objetos carregados, sendo eles:
 * 1 objeto de poltrona
 * 1 objeto de caixa aberta
 
-Após finalizar essa parte, já era possível observar os 13 objetos distintos carregados de arquivos .obj, atendendo a dois requisitos **Dois objetos carregados de arquivos** e **Cinco objetos no total**. Essa parte foi feita pelo integrante Leonardo.
+Além disso, foram incluídos 8 cubos na cena, esses cubos são gerados pelo próprio programa, eles não são lidos de nenhum arquivo.
 
-Descrever: Um objeto articulado (uso movimento relativo), parte feita pelo Thiago e Anderson
-Neste requisito, foram criados quatro objetos, cubos que orbitam o player a todo momento, não importanto se este se movimenta ou pula. Utilizando um timer para que o processo de cálculo e movimento desses objetos a todo momento. A nova posição é cálculada por meio das funções seno e cosseno e uma variável double determina qual o ângulo que o objeto se encontra na circunferência.
+Finalizando essa parte já era atendido a dois requisitos: **Dois objetos carregados de arquivos** e **Cinco objetos no total**. Essa parte foi feita pelo integrante Leonardo.
+
+Para criar o movimento relativo, foram incluídos quatro cubos que orbitam o player a todo momento, não importa se este se movimenta ou pula, os cubos ficaram rodando em volta do personagem a todo momento. Foi utilizando um _Timer_ para que o processo de cálculo e movimento desses objetos ocorra a todo momento. A nova posição do cubo é calculada por meio das funções seno e cosseno e uma variável _double_ determina qual o ângulo que o objeto se encontra na circunferência em volta ao personagem. Finalizando essa parte já era atendido ao requisito: **Um objeto articulado (uso movimento relativo)**. Essa parte foi feita pelo integrante Thiago.
 
 Descrever: Textura em algum modelo obj, parte feita pelo Anderson e Leonardo
 
@@ -44,7 +44,7 @@ Descrever: Textura em algum objeto simples, parte feita pelo Anderson
 
 Portando, todos os requisitos pedidos na Atividade Prática - A4 foram realizadas como descrito anteriormente e dentro do prazo estipulado. Foi requisitado também:
 
-* A documentação da fase na Wiki, descrição e indicação dos requisitos atendidos: feito exatamente nesse documento.
+* A documentação da fase na Wiki, descrição e indicação dos requisitos atendidos: feito exatamente nesse documento por todos os integrantes.
 
 * Apresentação do trabalho (tema, objetivos, funcionalidades): O tema do trabalho foi feito sobre a ideia de lego e com isso, o grupo construiu uma cena onde o objeto principal da cena é o boneco de lego que pode andar ou saltar. DESCREVER OBJETIVO DEPOIS. As funcionalidades do trabalho podem ser encontradas em [Manual de controle e opções](https://github.com/AndersonGarrote/TrabalhoCG/wiki/Manual-de-Controles-e-Op%C3%A7%C3%B5es).
 
