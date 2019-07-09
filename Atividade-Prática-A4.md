@@ -1,4 +1,4 @@
-Nessa etapa, o grupo deu continuidade ao código criado na fase anterior e implementou todos os requisitos pedidos pelo Professor da disciplina, os requisitos são:
+Nessa etapa, o grupo deu continuidade ao código criado na fase anterior e implementou quase todos os requisitos pedidos pelo Professor da disciplina, os requisitos são:
 * Dois objetos carregados de arquivos
 * Cinco objetos no total
 * Dois movimentos distintos
@@ -37,10 +37,9 @@ Finalizando essa parte já era atendido a dois requisitos: **Dois objetos carreg
 
 Para criar o movimento relativo, foram incluídos quatro cubos que orbitam o player a todo momento, não importa se este se movimenta ou pula, os cubos ficaram rodando em volta do personagem a todo momento. Foi utilizando um _Timer_ para que o processo de cálculo e movimento desses objetos ocorra a todo momento. A nova posição do cubo é calculada por meio das funções seno e cosseno e uma variável _double_ determina qual o ângulo que o objeto se encontra na circunferência em volta ao personagem. Finalizando essa parte já era atendido ao requisito: **Um objeto articulado (uso movimento relativo)**. Essa parte foi feita pelo integrante Thiago.
 
-Descrever: Textura em algum modelo obj, parte feita pelo Anderson e Leonardo
+O grupo tentou realizar o requisito de **Textura em algum modelo obj**, mas houve muita dificuldade em implementar esse requisito no projeto e por fim não foi possível adicionar uma textura em um modelo obj. 
 
 Descrever: Textura em algum objeto simples, parte feita pelo Anderson
-
 
 Portando, todos os requisitos pedidos na Atividade Prática - A4, com exceção do requisito **Textura em algum modelo obj**, foram realizadas como descrito anteriormente e dentro do prazo estipulado. Foi requisitado também:
 
