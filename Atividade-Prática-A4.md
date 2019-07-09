@@ -41,9 +41,9 @@ O grupo tentou realizar o requisito de **Textura em algum modelo obj**, mas houv
 
 O requisito de **Textura em algum objeto simples** foi implementado nos cubos que estão espalhados pela cena, com as faces sendo passadas para o _shader_ como um buffer de textura, tendo suas coordenadas interpoladas. A implementação pode ser verificada no método _paintCubeGL()_ da classe Objeto. Além disso, foi necessário alterar os arquivos dos shaders para estes exibirem a textura. Esta parte  foi feita pelo integrante Anderson.
 
-Como extra, implementamos um **Menu de selecão de shader**, que permite trocar o shader de todos os objetos da cena, escolhendo entre os algoritmos Phong e Gouraud. Esta parte foi feita pelo integrante Anderson.
+Como extra, implementamos um **Menu de selecão de shader**, que permite trocar o shader de todos os objetos da cena juntos, escolhendo entre os algoritmos Phong e Gouraud. Esta parte foi feita pelo integrante Anderson.
 
-Portando, todos os requisitos pedidos na Atividade Prática - A4, com exceção do requisito **Textura em algum modelo obj**, foram realizadas como descrito anteriormente e dentro do prazo estipulado. Foi requisitado também:
+Portanto, todos os requisitos pedidos na Atividade Prática - A4, com exceção do requisito **Textura em algum modelo obj**, foram realizadas como descrito anteriormente e dentro do prazo estipulado. Foi requisitado também:
 
 * A documentação da fase na Wiki, descrição e indicação dos requisitos atendidos: feito exatamente nesse documento por todos os integrantes.
 
