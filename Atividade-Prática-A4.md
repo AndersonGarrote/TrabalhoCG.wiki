@@ -5,7 +5,7 @@ Nessa etapa, o grupo deu continuidade ao código criado na fase anterior e imple
 * Uma curva de bézier
 * Textura em algum modelo obj
 * Textura em algum objeto simples
-* Shader próprio com cálculo de iluminação phong (em shader próprio)
+* Shader com cálculo de iluminação phong (em shader próprio)
 * Duas posições distintas de câmeras
 * Alguma iteração do usuário (teclado ou mouse)
 * Um objeto articulado (uso movimento relativo)
@@ -14,9 +14,9 @@ Mais adiante será descrito como o grupo atendeu cada requisito.
 
 Os requisitos: Alguma iteração do usuário (teclado ou mouse), duas posições distintas de câmeras e dois objetos carregados de arquivos já foram implementados na Atividade Prática A2, como não houve nenhum mudança em relação ao que foi implementado anteriormente, não será descrito novamente. [Mais informação sobre a atividade prática A2](https://github.com/AndersonGarrote/TrabalhoCG/wiki/Atividade-Pr%C3%A1tica---A2).
 
-Os requisitos: Uma curva de bézier e shader próprio com cálculo de iluminação phong (em shader próprio ) já foram implementados na Atividade Prática A3, como não houve nenhuma mudança em relação ao que foi implementado anteriormente, não será descrito novamente. [Mais informações sobre a atividade prática A3](https://github.com/AndersonGarrote/TrabalhoCG/wiki/Atividade-Pr%C3%A1tica-A3).
+Os requisitos: Uma curva de bézier e shader com cálculo de iluminação phong (em shader próprio) já foram implementados na Atividade Prática A3, como não houve nenhuma mudança em relação ao que foi implementado anteriormente, não será descrito novamente. [Mais informações sobre a atividade prática A3](https://github.com/AndersonGarrote/TrabalhoCG/wiki/Atividade-Pr%C3%A1tica-A3).
 
-O requisito: Dois movimentos distintos já foi implementado anteriormente, o primeiro movimento é o de andar com as teclas (W, A, S ou D) que foi implementado na [Atividade Prática A2](https://github.com/AndersonGarrote/TrabalhoCG/wiki/Atividade-Pr%C3%A1tica---A2) e o segundo movimento é o de pular com a tecla de espaço que foi implementando na [Atividade Prática A3](https://github.com/AndersonGarrote/TrabalhoCG/wiki/Atividade-Pr%C3%A1tica-A3), como não houve nenhuma mudança em relação ao que foi implementado anteriormente, não será descrito novamente.
+O requisito: Dois movimentos distintos já foi implementado anteriormente, o primeiro movimento é o de andar com as teclas (W, A, S ou D) que foi implementado na [Atividade Prática A2](https://github.com/AndersonGarrote/TrabalhoCG/wiki/Atividade-Pr%C3%A1tica---A2) e o segundo movimento é o de saltar com a tecla de espaço que foi implementando na [Atividade Prática A3](https://github.com/AndersonGarrote/TrabalhoCG/wiki/Atividade-Pr%C3%A1tica-A3), como não houve nenhuma mudança em relação ao que foi implementado anteriormente, não será descrito novamente.
 
 O código da fase anterior já carregava mais de um objeto, logo, não foi preciso implementar essa funcionalidade, apenas foi necessário adicionar/importar os arquivos .obj, posicionar os objetos nas devidas posições, com a correção de escala e rotação para montar o cenário. Com isso, foi preciso alterar apenas o código GLWidget.cpp. 
 
