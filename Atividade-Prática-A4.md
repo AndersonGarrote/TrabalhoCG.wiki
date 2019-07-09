@@ -31,7 +31,7 @@ No total, foram 9 objetos carregados de arquivo (.obj), sendo eles:
 * 1 objeto de poltrona
 * 1 objeto de caixa aberta
 
-Além disso, foram incluídos 8 cubos na cena, esses cubos são gerados pelo próprio programa, eles não são lidos de nenhum arquivo.
+Além disso, foram incluídos 8 cubos na cena (4 cubos espalhados pela cena e 4 cubos em volta do personagem), esses cubos são gerados pelo próprio programa, eles não são lidos de nenhum arquivo.
 
 Finalizando essa parte já era atendido a dois requisitos: **Dois objetos carregados de arquivos** e **Cinco objetos no total**. Essa parte foi feita pelo integrante Leonardo.
 
